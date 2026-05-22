@@ -1,0 +1,5 @@
+# Ignore Psi4 folder
+psi4/
+
+ .vscode/settings.json
+ 

@@ -1,0 +1,295 @@
+
+Host: DESKTOP-29E78IL
+
+Timers On : Thu May 21 11:12:09 2026
+Timers Off: Thu May 21 11:12:10 2026
+
+Wall Time:        1.67 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+
+--------------------------------------------------------------------------------------
+
+**************************************************************************************
+
+Host: DESKTOP-29E78IL
+
+Timers On : Thu May 21 11:43:45 2026
+Timers Off: Thu May 21 11:43:50 2026
+
+Wall Time:        4.19 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+
+--------------------------------------------------------------------------------------
+
+**************************************************************************************
+
+Host: DESKTOP-29E78IL
+
+Timers On : Thu May 21 12:51:42 2026
+Timers Off: Thu May 21 12:51:44 2026
+
+Wall Time:        2.02 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+
+--------------------------------------------------------------------------------------
+
+**************************************************************************************
+
+Host: DESKTOP-29E78IL
+
+Timers On : Thu May 21 12:51:56 2026
+Timers Off: Thu May 21 12:51:58 2026
+
+Wall Time:        1.57 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+
+--------------------------------------------------------------------------------------
+
+**************************************************************************************
+
+Host: DESKTOP-29E78IL
+
+Timers On : Thu May 21 12:53:30 2026
+Timers Off: Thu May 21 12:53:32 2026
+
+Wall Time:        1.40 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+
+--------------------------------------------------------------------------------------
+
+**************************************************************************************
+
+Host: DESKTOP-29E78IL
+
+Timers On : Thu May 21 12:54:03 2026
+Timers Off: Thu May 21 12:54:04 2026
+
+Wall Time:        1.42 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+
+--------------------------------------------------------------------------------------
+
+**************************************************************************************
+
+Host: DESKTOP-29E78IL
+
+Timers On : Thu May 21 12:55:47 2026
+Timers Off: Thu May 21 12:55:48 2026
+
+Wall Time:        1.34 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+
+--------------------------------------------------------------------------------------
+
+**************************************************************************************
+
+Host: DESKTOP-29E78IL
+
+Timers On : Thu May 21 12:57:44 2026
+Timers Off: Thu May 21 12:59:06 2026
+
+Wall Time:       81.88 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+
+--------------------------------------------------------------------------------------
+
+**************************************************************************************
+
+Host: DESKTOP-29E78IL
+
+Timers On : Thu May 21 12:59:15 2026
+Timers Off: Thu May 21 12:59:24 2026
+
+Wall Time:        9.64 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+V: Grid                             :      0.000u      0.000s      0.791w      1 calls
+build grid                          :      0.000u      0.000s      0.672w      1 calls
+post-process grid                   :      0.000u      0.000s      0.119w      1 calls
+
+--------------------------------------------------------------------------------------
+V: Grid                             :      0.000u      0.000s      0.791w      1 calls
+| build grid                        :      0.000u      0.000s      0.672w      1 calls
+| post-process grid                 :      0.000u      0.000s      0.119w      1 calls
+
+**************************************************************************************
+
+Host: DESKTOP-29E78IL
+
+Timers On : Thu May 21 13:02:12 2026
+Timers Off: Thu May 21 13:02:15 2026
+
+Wall Time:        3.20 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+
+--------------------------------------------------------------------------------------
+
+**************************************************************************************
+
+Host: DESKTOP-29E78IL
+
+Timers On : Thu May 21 13:03:36 2026
+Timers Off: Thu May 21 13:03:41 2026
+
+Wall Time:        5.41 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+
+--------------------------------------------------------------------------------------
+
+**************************************************************************************
+
+Host: DESKTOP-29E78IL
+
+Timers On : Thu May 21 13:04:14 2026
+Timers Off: Thu May 21 13:04:23 2026
+
+Wall Time:        8.68 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+V: Grid                             :      0.000u      0.000s      0.678w      1 calls
+build grid                          :      0.000u      0.000s      0.570w      1 calls
+post-process grid                   :      0.000u      0.000s      0.108w      1 calls
+
+--------------------------------------------------------------------------------------
+V: Grid                             :      0.000u      0.000s      0.678w      1 calls
+| build grid                        :      0.000u      0.000s      0.570w      1 calls
+| post-process grid                 :      0.000u      0.000s      0.108w      1 calls
+
+**************************************************************************************
+
+Host: DESKTOP-29E78IL
+
+Timers On : Fri May 22 09:50:43 2026
+Timers Off: Fri May 22 09:50:45 2026
+
+Wall Time:        2.42 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+
+--------------------------------------------------------------------------------------
+
+**************************************************************************************
+
+Host: DESKTOP-29E78IL
+
+Timers On : Fri May 22 09:52:36 2026
+Timers Off: Fri May 22 09:53:53 2026
+
+Wall Time:       77.34 seconds
+
+                                                       Time (seconds)
+Module                                       User      System        Wall        Calls
+V: Grid                             :      0.000u      0.000s      2.149w      9 calls
+build grid                          :      0.000u      0.000s      1.239w      9 calls
+post-process grid                   :      0.000u      0.000s      0.908w      9 calls
+DFH: sparsity prep                  :      0.000u      0.000s      0.247w      9 calls
+Libint2ERI::Libint2ERI              :      0.000u      0.000s      0.785w    178 calls
+DFH: initialize()                   :      0.000u      0.000s      3.381w      9 calls
+DFH: AO Construction                :      0.000u      0.000s      0.687w      9 calls
+DFH: AO-Met. Contraction            :      0.000u      0.000s      1.089w      9 calls
+HF: Form core H                     :      0.000u      0.000s      0.142w      9 calls
+HF: Form S/X                        :      0.000u      0.000s      0.027w      9 calls
+HF: Guess                           :      0.000u      0.000s      0.237w      9 calls
+SAD Guess                           :      0.000u      0.000s      0.233w      2 calls
+HF: Form G                          :      0.000u      0.000s     26.186w    112 calls
+RV: Form V                          :      0.000u      0.000s     22.794w    112 calls
+Properties                          :     75.882p                         263137 calls
+Functional                          :     60.191p                         263137 calls
+V_xc                                :     71.729p                         245589 calls
+JK: D                               :      0.000u      0.000s      0.007w    112 calls
+JK: USO2AO                          :      0.000u      0.000s      0.000w    112 calls
+JK: JK                              :      0.000u      0.000s      3.369w    112 calls
+DFH: compute_JK()                   :      0.000u      0.000s      3.367w    112 calls
+DFH: Grabbing AOs                   :      0.000u      0.000s      0.000w    112 calls
+DFH: compute_J                      :      0.000u      0.000s      0.450w    112 calls
+DFH: compute_K                      :      0.000u      0.000s      2.010w    112 calls
+JK: AO2USO                          :      0.000u      0.000s      0.000w    112 calls
+HF: Form F                          :      0.000u      0.000s      0.006w    112 calls
+HF: Form D                          :      0.000u      0.000s      0.004w    112 calls
+HF: DIIS                            :      0.000u      0.000s      1.541w    110 calls
+HF: Form C                          :      0.000u      0.000s      0.350w    110 calls
+Grad: V T Perturb                   :      0.000u      0.000s      0.073w      8 calls
+Grad: S                             :      0.000u      0.000s      0.023w      8 calls
+Grad: JK                            :      0.000u      0.000s      5.394w      8 calls
+JKGrad: Amn                         :      0.000u      0.000s      1.347w      8 calls
+JKGrad: Awmn                        :      0.000u      0.000s      0.000w      8 calls
+JKGrad: AB                          :      0.000u      0.000s      1.194w      8 calls
+JKGrad: UV                          :      0.000u      0.000s      0.195w      8 calls
+JKGrad: ABx                         :      0.000u      0.000s      0.109w      8 calls
+JKGrad: Amnx                        :      0.000u      0.000s      2.497w      8 calls
+Grad: XC                            :      0.000u      0.000s      6.005w      8 calls
+V_xc gradient                       :     14.636p                          17548 calls
+
+--------------------------------------------------------------------------------------
+V: Grid                             :      0.000u      0.000s      2.149w      9 calls
+| build grid                        :      0.000u      0.000s      1.239w      9 calls
+| post-process grid                 :      0.000u      0.000s      0.908w      9 calls
+DFH: sparsity prep                  :      0.000u      0.000s      0.247w      9 calls
+| Libint2ERI::Libint2ERI            :      0.000u      0.000s      0.175w      9 calls
+DFH: initialize()                   :      0.000u      0.000s      3.381w      9 calls
+| Libint2ERI::Libint2ERI            :      0.000u      0.000s      0.209w     81 calls
+| DFH: AO Construction              :      0.000u      0.000s      0.687w      9 calls
+| DFH: AO-Met. Contraction          :      0.000u      0.000s      1.089w      9 calls
+HF: Form core H                     :      0.000u      0.000s      0.142w      9 calls
+HF: Form S/X                        :      0.000u      0.000s      0.027w      9 calls
+HF: Guess                           :      0.000u      0.000s      0.237w      9 calls
+| SAD Guess                         :      0.000u      0.000s      0.233w      2 calls
+HF: Form G                          :      0.000u      0.000s     26.186w    112 calls
+| RV: Form V                        :      0.000u      0.000s     22.794w    112 calls
+| | Properties                      :     48.042p                         245589 calls
+| | Functional                      :     56.344p                         245589 calls
+| | V_xc                            :     71.729p                         245589 calls
+| JK: D                             :      0.000u      0.000s      0.007w    112 calls
+| JK: USO2AO                        :      0.000u      0.000s      0.000w    112 calls
+| JK: JK                            :      0.000u      0.000s      3.369w    112 calls
+| | DFH: compute_JK()               :      0.000u      0.000s      3.367w    112 calls
+| | | DFH: Grabbing AOs             :      0.000u      0.000s      0.000w    112 calls
+| | | DFH: compute_J                :      0.000u      0.000s      0.450w    112 calls
+| | | DFH: compute_K                :      0.000u      0.000s      2.010w    112 calls
+| JK: AO2USO                        :      0.000u      0.000s      0.000w    112 calls
+HF: Form F                          :      0.000u      0.000s      0.006w    112 calls
+HF: Form D                          :      0.000u      0.000s      0.004w    112 calls
+HF: DIIS                            :      0.000u      0.000s      1.541w    110 calls
+HF: Form C                          :      0.000u      0.000s      0.350w    110 calls
+Grad: V T Perturb                   :      0.000u      0.000s      0.073w      8 calls
+Grad: S                             :      0.000u      0.000s      0.023w      8 calls
+Grad: JK                            :      0.000u      0.000s      5.394w      8 calls
+| JKGrad: Amn                       :      0.000u      0.000s      1.347w      8 calls
+| | Libint2ERI::Libint2ERI          :      0.000u      0.000s      0.193w      8 calls
+| JKGrad: Awmn                      :      0.000u      0.000s      0.000w      8 calls
+| JKGrad: AB                        :      0.000u      0.000s      1.194w      8 calls
+| | Libint2ERI::Libint2ERI          :      0.000u      0.000s      0.010w     64 calls
+| JKGrad: UV                        :      0.000u      0.000s      0.195w      8 calls
+| JKGrad: ABx                       :      0.000u      0.000s      0.109w      8 calls
+| | Libint2ERI::Libint2ERI          :      0.000u      0.000s      0.002w      8 calls
+| JKGrad: Amnx                      :      0.000u      0.000s      2.497w      8 calls
+| | Libint2ERI::Libint2ERI          :      0.000u      0.000s      0.197w      8 calls
+Grad: XC                            :      0.000u      0.000s      6.005w      8 calls
+| Properties                        :     27.840p                          17548 calls
+| Functional                        :      3.847p                          17548 calls
+| V_xc gradient                     :     14.636p                          17548 calls
+
+**************************************************************************************
